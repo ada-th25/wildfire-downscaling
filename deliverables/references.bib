@@ -93,6 +93,22 @@
   keywords = {Biological system modeling,Cascade-based methods,diffusion model,Diffusion models,Image synthesis,remote sensing,Spatial resolution,spectral super-resolution,Superresolution,Task analysis,Training}
 }
 
+@inproceedings{chenSuperResolutionGOESABI2023,
+  title = {Super-{{Resolution}} of {{GOES ABI Data Based}} on {{VIIRS Measurements}} and {{Auxiliary Environmental Information}}},
+  booktitle = {{{IGARSS}} 2023 - 2023 {{IEEE International Geoscience}} and {{Remote Sensing Symposium}}},
+  author = {Chen, Haonan and Cao, Changyong},
+  date = {2023-07},
+  pages = {3889--3892},
+  issn = {2153-7003},
+  doi = {10.1109/IGARSS52108.2023.10283330},
+  url = {https://ieeexplore.ieee.org/document/10283330},
+  urldate = {2026-12-06},
+  abstract = {Due to the limited spatial or temporal resolution, current satellite-based products from VIIRS (Visible Infrared Imaging Radiometer Suite), MODIS (Moderate Resolution Imaging Spectroradiometer), and GOES ABI (Geostationary Operational Environmental Satellite Advanced Baseline Imager) are often inadequate for real-time applications such as wildfire edge detection and wildfire suppression. The overarching goal of this research is to employ deep learning to create high spatial and temporal resolution fire products needed by fire managers for real-time wildfire monitoring and perimeter mapping. To create a super-resolution GOES fire product, this paper will adapt an Enhanced Super-Resolution Generative Adversarial Network (ESRGAN) to train the 2-km GOES ABI data (Channels 2, 7, 14, and 15 in particular). The concurrent overlapping higher spatial resolution VIIRS data (Channels I1-I5, 375 m resolution) from Suomi NPP, NOAA-20, and NOAA-21 (nominal temporal resolution is 12 h or less depending on the latitude) will be used as target labels in training the deep learning super-resolution model for downscaling GOES ABI data. The adapted ESRGAN model can then be applied to the real-time high temporal resolution GOES ABI data to produce high spatial resolution, i.e., 375-m, fire products.},
+  eventtitle = {{{IGARSS}} 2023 - 2023 {{IEEE International Geoscience}} and {{Remote Sensing Symposium}}},
+  keywords = {Adaptation models,Deep learning,GOES ABI,Radiometry,Real-time systems,Satellite broadcasting,super resolution,Superresolution,Training,VIIRS,Wildfire detection},
+  file = {/Users/th25/Zotero/storage/EGVCWH7Q/10283330.html}
+}
+
 @article{daiMoCoLSKModalityConditionedHighResolution2025,
   title = {{{MoCoLSK}}: {{Modality-Conditioned High-Resolution Downscaling}} for {{Land Surface Temperature}}},
   shorttitle = {{{MoCoLSK}}},
@@ -147,6 +163,24 @@
   file = {/Users/th25/Zotero/storage/5IBJ6QYL/de Almeida Pereira et al. - 2021 - Active fire detection in Landsat-8 imagery A large-scale dataset and a deep-learning study.pdf;/Users/th25/Zotero/storage/6JYYWJAV/S092427162100160X.html}
 }
 
+@online{dekavallaDeepLearningBasedDownscaling2025,
+  type = {SSRN Scholarly Paper},
+  title = {Deep {{Learning-Based Downscaling}} of {{Seviri Data}} for {{High Spatial Resolution Near-Real-Time Wildfire Monitoring}}},
+  author = {Dekavalla, Maria and Paletta, Quentin and Tsiakos, Chrysovalantis and Amditis, Angelos},
+  date = {2025-04-15},
+  number = {5217972},
+  eprint = {5217972},
+  eprinttype = {Social Science Research Network},
+  location = {Rochester, NY},
+  doi = {10.2139/ssrn.5217972},
+  url = {https://papers.ssrn.com/abstract=5217972},
+  urldate = {2026-12-06},
+  abstract = {The increasing frequency and severity of wildfires highlight the urgent need for accurate, near-real-time wildfire monitoring systems. Satellite-based fire detection, particularly from sensors onboard geostationary platforms like the Spinning Enhanced Visible and InfraRed Imager (SEVIRI), provides frequent updates but suffers from a low spatial resolution (3 km at the equator). This limitation hinders effective wildfire monitoring and emergency response. To address this, the ESA-funded ASIMOV project introduces a multimodal deep learning (DL)-based framework to downscale SEVIRI data for wildfire monitoring, achieving a higher spatial resolution of 1 km, which is comparable to those of Low Earth Orbit (LEO) sensors like the Moderate Resolution Imaging Spectroradiometer (MODIS). This study examines two DL architectures, U-Net and autoencoder, utilising specialised loss functions to handle the class imbalance, leading to super-resolved active fire maps with near-real-time updates every five minutes. Uncertainty estimation methods were applied to quantify the model's prediction confidence. This novel framework is the first approach that applies DL for the spatial downscaling of SEVIRI data, specifically for active wildfire monitoring applications, and achieved superior performance in providing near-real-time 1 km resolution active fire maps.},
+  langid = {english},
+  pubstate = {prepublished},
+  keywords = {Deep learning,Moderate Resolution Imaging Spectroradiometer (MODIS),remote sensing,Spinning Enhanced Visible and InfraRed Imager (SEVIRI),super-resolution,Uncertainty Estimation,wildfire}
+}
+
 @dataset{earthsciencedatasystemsVIIRSSNPPBand2025,
   title = {{{VIIRS}} ({{S-NPP}}) {{I Band}} 375 m {{Active Fire Product NRT}} ({{Vector}} Data) | {{NASA Earthdata}}},
   author = {family=Earth Science Data Systems, given=NASA, given-i=NASA},
@@ -190,7 +224,7 @@
 }
 
 @article{gorelickGoogleEarthEngine2017,
-  title = {Google {{Earth Engine}}: {{Planetary-scale}} Geospatial Analysis for Everyone},
+  title = {Google {{Earth Engine}}: {{Planetary}}-Scale Geospatial Analysis for Everyone},
   shorttitle = {Google {{Earth Engine}}},
   author = {Gorelick, Noel and Hancher, Matt and Dixon, Mike and Ilyushchenko, Simon and Thau, David and Moore, Rebecca},
   date = {2017-12-01},
@@ -366,16 +400,21 @@
   file = {/Users/th25/Zotero/storage/DS5XM95Y/Lin et al. - 2018 - Focal Loss for Dense Object Detection.pdf;/Users/th25/Zotero/storage/4N7RRE9J/1708.html}
 }
 
-@online{liPreliminaryEvaluationGOES162020,
+@article{liPreliminaryEvaluationGOES162020,
   title = {A Preliminary Evaluation of {{GOES-16}} Active Fire Product Using {{Landsat-8}} and {{VIIRS}} Active Fire Data, and Ground-Based Prescribed Fire Records},
   author = {Li, Fangjun and Zhang, Xiaoyang and Kondragunta, Shobha and Schmidt, Christopher C. and Holmes, Christopher D.},
-  date = {2020},
+  date = {2020-02-01},
+  journaltitle = {Remote Sensing of Environment},
+  shortjournal = {Remote Sens. Environ.},
   volume = {237},
-  url = {https://repository.library.noaa.gov},
-  urldate = {2026-08-21},
-  abstract = {Satellite-based active fire data provide indispensable information for monitoring global fire activity and understanding its impacts on climate and air quality. Yet the limited spatiotemporal sampling capacities of current satellites result in considerable uncertainties in fire observation and emissions estimation. The mitigation of these uncertainties mainly relies on new remote-sensing technology. The Advanced Baseline Imager (ABI) onboard the Geostationary Operational Environmental Satellite-R (GOES-R) Series observes fires across North and South Americas at an unprecedentedly spatiotemporal resolution of nominal 2 km every 5–15 min. This study evaluated the GOES-16 (the first GOES-R satellite) ABI active fire product using active fire data derived from the 30-m Landsat-8 and the 375-m and 750-m Visible Infrared Imaging Radiometer Suite (VIIRS), and ground-based burning data across the southeastern Conterminous United States (CONUS) during the 2018 peak fire season. Specifically, we characterized the overall fire detection performance of the ABI active fire detections, estimated omission and commission errors, and evaluated ABI fire radiative power (FRP). The results showed that the ABI fire detection probability and its omission and commission errors were highly related to fire size and temporal period. ABI detection probability was higher than 95\% for the fire pixel that contained over 114 Landsat-8 (30 m) fire detections or 11 VIIRS (375 m) detections. During a period of ±8 h, ABI detected 19\% and 29\% more fires observed by Landsat-8 and 375-m VIIRS, respectively. Correspondingly, the omission error could reduce by up to 33\%. Further, ABI was able to detect 6–22\% and 31–42\% more ground-recorded fires than VIIRS in Georgia and Florida States, respectively, but ABI still missed many very small fires because ABI was hard to detect fires smaller than \textasciitilde 34.5 MW. Additionally, compared with 750-m VIIRS FRP, ABI FRP was \textasciitilde 30–50\% larger in individual fire events but was overall similar at a regional scale.},
-  langid = {english},
-  file = {/Users/th25/Zotero/storage/H3GNAB6D/Li et al. - 2020 - A preliminary evaluation of GOES-16 active fire product using Landsat-8 and VIIRS active fire data,.pdf}
+  pages = {111600},
+  issn = {0034-4257},
+  doi = {10.1016/j.rse.2019.111600},
+  url = {https://www.sciencedirect.com/science/article/pii/S0034425719306200},
+  urldate = {2026-12-07},
+  abstract = {Satellite-based active fire data provide indispensable information for monitoring global fire activity and understanding its impacts on climate and air quality. Yet the limited spatiotemporal sampling capacities of current satellites result in considerable uncertainties in fire observation and emissions estimation. The mitigation of these uncertainties mainly relies on new remote-sensing technology. The Advanced Baseline Imager (ABI) onboard the Geostationary Operational Environmental Satellite-R (GOES-R) Series observes fires across North and South Americas at an unprecedentedly spatiotemporal resolution of nominal 2~km every 5–15~min. This study evaluated the GOES-16 (the first GOES-R satellite) ABI active fire product using active fire data derived from the 30-m Landsat-8 and the 375-m and 750-m Visible Infrared Imaging Radiometer Suite (VIIRS), and ground-based burning data across the southeastern Conterminous United States (CONUS) during the 2018 peak fire season. Specifically, we characterized the overall fire detection performance of the ABI active fire detections, estimated omission and commission errors, and evaluated ABI fire radiative power (FRP). The results showed that the ABI fire detection probability and its omission and commission errors were highly related to fire size and temporal period. ABI detection probability was higher than 95\% for the fire pixel that contained over 114 Landsat-8 (30~m) fire detections or 11 VIIRS (375~m) detections. During a period of ±8~h, ABI detected 19\% and 29\% more fires observed by Landsat-8 and 375-m VIIRS, respectively. Correspondingly, the omission error could reduce by up to 33\%. Further, ABI was able to detect 6–22\% and 31–42\% more ground-recorded fires than VIIRS in Georgia and Florida States, respectively, but ABI still missed many very small fires because ABI was hard to detect fires smaller than \textasciitilde 34.5~MW. Additionally, compared with 750-m VIIRS FRP, ABI FRP was \textasciitilde 30–50\% larger in individual fire events but was overall similar at a regional scale.},
+  keywords = {Active fire product evaluation,GOES-16,Landsat8,Southeastern CONUS,VIIRS},
+  file = {/Users/th25/Zotero/storage/YLXTBJBI/Li et al. - 2020 - A preliminary evaluation of GOES-16 active fire product using Landsat-8 and VIIRS active fire data,.pdf;/Users/th25/Zotero/storage/AEATDLIC/S0034425719306200.html}
 }
 
 @article{liStepwiseDownscalingERA5Land2025,
@@ -535,7 +574,7 @@
   urldate = {2026-08-23},
   abstract = {In machine learning (ML), a widespread claim is that the area under the precision-recall curve (AUPRC) is a superior metric for model comparison to the area under the receiver operating characteristic (AUROC) for tasks with class imbalance. This paper refutes this notion on two fronts. First, we theoretically characterize the behavior of AUROC and AUPRC in the presence of model mistakes, establishing clearly that AUPRC is not generally superior in cases of class imbalance. We further show that AUPRC can be a harmful metric as it can unduly favor model improvements in subpopulations with more frequent positive labels, heightening algorithmic disparities. Next, we empirically support our theory using experiments on both semi-synthetic and real-world fairness datasets. Prompted by these insights, we conduct a review of over 1.5 million scientific papers to understand the origin of this invalid claim, finding that it is often made without citation, misattributed to papers that do not argue this point, and aggressively over-generalized from source arguments. Our findings represent a dual contribution: a significant technical advancement in understanding the relationship between AUROC and AUPRC and a stark warning about unchecked assumptions in the ML community.},
   pubstate = {prepublished},
-  keywords = {auprc,auroc,Computer Science - Machine Learning,Statistics - Methodology},
+  keywords = {auprc,auroc,class imbalance,Computer Science - Machine Learning,Statistics - Methodology},
   file = {/Users/th25/Zotero/storage/DI393ABU/McDermott et al. - 2025 - A Closer Look at AUROC and AUPRC under Class Imbalance.pdf;/Users/th25/Zotero/storage/LMVR2CGL/2401.html}
 }
 
@@ -777,8 +816,8 @@
 }
 
 @online{wangDeepLearningImage2020,
-  title = {Deep {{Learning}} for {{Image Super-resolution}}: {{A Survey}}},
-  shorttitle = {Deep {{Learning}} for {{Image Super-resolution}}},
+  title = {Deep {{Learning}} for {{Image Super}}-Resolution: {{A Survey}}},
+  shorttitle = {Deep {{Learning}} for {{Image Super}}-Resolution},
   author = {Wang, Zhihao and Chen, Jian and Hoi, Steven C. H.},
   date = {2020-02-08},
   eprint = {1902.06068},
@@ -794,8 +833,8 @@
 }
 
 @online{wangDeepLearningImage2020a,
-  title = {Deep {{Learning}} for {{Image Super-resolution}}: {{A Survey}}},
-  shorttitle = {Deep {{Learning}} for {{Image Super-resolution}}},
+  title = {Deep {{Learning}} for {{Image Super}}-Resolution: {{A Survey}}},
+  shorttitle = {Deep {{Learning}} for {{Image Super}}-Resolution},
   author = {Wang, Zhihao and Chen, Jian and Hoi, Steven C. H.},
   date = {2020-02-08},
   eprint = {1902.06068},
@@ -936,6 +975,24 @@
   file = {/Users/th25/Zotero/storage/S9AVZ8RV/Wang et al. - 2025 - VGGT Visual Geometry Grounded Transformer.pdf;/Users/th25/Zotero/storage/B628XEGF/2503.html}
 }
 
+@article{woosterSatelliteRemoteSensing2021,
+  title = {Satellite Remote Sensing of Active Fires: {{History}} and Current Status, Applications and Future Requirements},
+  shorttitle = {Satellite Remote Sensing of Active Fires},
+  author = {Wooster, Martin J. and Roberts, Gareth J. and Giglio, Louis and Roy, David P. and Freeborn, Patrick H and Boschetti, Luigi and Justice, Chris and Ichoku, Charles and Schroeder, Wilfrid and Davies, Diane and Smith, Alistair M. S. and Setzer, Alberto and Csiszar, Ivan and Strydom, Tercia and Frost, Philip and Zhang, Tianran and Xu, Weidong and family=Jong, given=Mark C, prefix=de, useprefix=true and Johnston, Joshua M. and Ellison, Luke and Vadrevu, Krishna and Sparks, Aaron M. and Nguyen, Hannah and McCarty, Jessica and Tanpipat, Veerachai and Schmidt, Chris and San-Miguel-Ayanz, Jesus},
+  date = {2021-12-15},
+  journaltitle = {Remote Sensing of Environment},
+  shortjournal = {Remote Sens. Environ.},
+  volume = {267},
+  pages = {112694},
+  issn = {0034-4257},
+  doi = {10.1016/j.rse.2021.112694},
+  url = {https://www.sciencedirect.com/science/article/pii/S0034425721004144},
+  urldate = {2026-12-07},
+  abstract = {Landscape fire is a widespread, somewhat unpredictable phenomena that plays an important part in Earth's biogeochemical cycling. In many biomes worldwide fire also provides multiple ecological benefits, but in certain circumstances can also pose a risk to life and infrastructure, lead to net increases in atmospheric greenhouse gas concentrations, and to degradation in air quality and consequently human health. Accurate, timely and frequently updated information on landscape fire activity is essential to improve our understanding of the drivers and impacts of this form of biomass burning, as well as to aid fire management. This information can only be provided using satellite Earth Observation (EO) approaches, and remote sensing of active fire is one of the key techniques used. This form of EO is based on detecting the signature of the (mostly infrared) electromagnetic radiation emitted as biomass burns. Since the early 1980's, active fire (AF) remote sensing conducted using low Earth orbit (LEO) satellites has been deployed in certain regions of the world to map the location and timing of landscape fire occurrence, and from the early 2000's global-scale information updated multiple times per day has been easily available to all. Geostationary (GEO) satellites provide even higher frequency AF information, more than 100 times per day in some cases, and both LEO- and GEO-derived AF products now often include estimates of a fires characteristics, such as its fire radiative power (FRP) output, in addition to the fires detection. AF data provide information relevant to fire activity ongoing when the EO data were collected, and this can be delivered with very low latency times to support applications such as air quality forecasting. Here we summarize the history of achievements in the field of active fire remote sensing, review the physical basis of the approaches used, the nature of the AF detection and characterization techniques deployed, and highlight some of the key current capabilities and applications. Finally, we list some important developments we believe deserve focus in future years.},
+  keywords = {Active fire,FRP,Infrared,Review,Satellites},
+  file = {/Users/th25/Zotero/storage/MPHV3XHR/Wooster et al. - 2021 - Satellite remote sensing of active fires History and current status, applications and future requir.pdf;/Users/th25/Zotero/storage/LW2HP7KS/S0034425721004144.html}
+}
+
 @online{xiaoEDiffSREfficientDiffusion2023,
   title = {{{EDiffSR}}: {{An Efficient Diffusion Probabilistic Model}} for {{Remote Sensing Image Super-Resolution}}},
   shorttitle = {{{EDiffSR}}},
@@ -1040,7 +1097,7 @@
 }
 
 @article{zhuAnatomyNetDeepLearning2019,
-  title = {{{AnatomyNet}}: {{Deep Learning}} for {{Fast}} and {{Fully Automated Whole-volume Segmentation}} of {{Head}} and {{Neck Anatomy}}},
+  title = {{{AnatomyNet}}: {{Deep Learning}} for {{Fast}} and {{Fully Automated Whole}}-Volume {{Segmentation}} of {{Head}} and {{Neck Anatomy}}},
   shorttitle = {{{AnatomyNet}}},
   author = {Zhu, Wentao and Huang, Yufang and Zeng, Liang and Chen, Xuming and Liu, Yong and Qian, Zhen and Du, Nan and Fan, Wei and Xie, Xiaohui},
   date = {2019-02},
@@ -1059,4 +1116,20 @@
   abstract = {Methods: Our deep learning model, called AnatomyNet, segments OARs from head and neck CT images in an end-to-end fashion, receiving whole-volume HaN CT images as input and generating masks of all OARs of interest in one shot. AnatomyNet is built upon the popular 3D U-net architecture, but extends it in three important ways: 1) a new encoding scheme to allow auto-segmentation on whole-volume CT images instead of local patches or subsets of slices, 2) incorporating 3D squeeze-and-excitation residual blocks in encoding layers for better feature representation, and 3) a new loss function combining Dice scores and focal loss to facilitate the training of the neural model. These features are designed to address two main challenges in deep-learning-based HaN segmentation: a) segmenting small anatomies (i.e., optic chiasm and optic nerves) occupying only a few slices, and b) training with inconsistent data annotations with missing ground truth for some anatomical structures. Results: We collected 261 HaN CT images to train AnatomyNet, and used MICCAI Head and Neck Auto Segmentation Challenge 2015 as a benchmark dataset to evaluate the performance of AnatomyNet. The objective is to segment nine anatomies: brain stem, chiasm, mandible, optic nerve left, optic nerve right, parotid gland left, parotid gland right, submandibular gland left, and submandibular gland right. Compared to previous state-of-the-art results from the MICCAI 2015 competition, AnatomyNet increases Dice similarity coefficient by 3.3\% on average. AnatomyNet takes about 0.12 seconds to fully segment a head and neck CT image of dimension 178 x 302 x 225, significantly faster than previous methods. In addition, the model is able to process whole-volume CT images and delineate all OARs in one pass, requiring little pre- or post-processing. https://github.com/wentaozhu/AnatomyNet-for-anatomical-segmentation.git.},
   keywords = {Computer Science - Computer Vision and Pattern Recognition,Computer Science - Machine Learning,Computer Science - Neural and Evolutionary Computing,focal dice loss},
   file = {/Users/th25/Zotero/storage/8YDVVFSC/Zhu et al. - 2019 - AnatomyNet Deep Learning for Fast and Fully Automated Whole-volume Segmentation of Head and Neck An.pdf;/Users/th25/Zotero/storage/JAD9E26G/1808.html}
+}
+
+@article{zhuEnhancedSpatialTemporal2010,
+  title = {An Enhanced Spatial and Temporal Adaptive Reflectance Fusion Model for Complex Heterogeneous Regions},
+  author = {Zhu, Xiaolin and Chen, Jin and Gao, Feng and Chen, Xuehong and Masek, Jeffrey G.},
+  date = {2010},
+  journaltitle = {Remote Sensing of Environment},
+  shortjournal = {Remote Sens. Environ.},
+  volume = {114},
+  number = {11},
+  pages = {2610--2623},
+  issn = {0034-4257},
+  doi = {10.1016/j.rse.2010.05.032},
+  url = {https://www.sciencedirect.com/science/article/pii/S0034425710001884},
+  abstract = {Due to technical and budget limitations, remote sensing instruments trade spatial resolution and swath width. As a result not one sensor provides both high spatial resolution and high temporal resolution. However, the ability to monitor seasonal landscape changes at fine resolution is urgently needed for global change science. One approach is to “blend” the radiometry from daily, global data (e.g. MODIS, MERIS, SPOT-Vegetation) with data from high-resolution sensors with less frequent coverage (e.g. Landsat, CBERS, ResourceSat). Unfortunately, existing algorithms for blending multi-source data have some shortcomings, particularly in accurately predicting the surface reflectance of heterogeneous landscapes. This study has developed an enhanced spatial and temporal adaptive reflectance fusion model (ESTARFM) based on the existing STARFM algorithm, and has tested it with both simulated and actual satellite data. Results show that ESTARFM improves the accuracy of predicted fine-resolution reflectance, especially for heterogeneous landscapes, and preserves spatial details. Taking the NIR band as an example, for homogeneous regions the prediction of the ESTARFM is slightly better than the STARFM (average absolute difference [AAD] 0.0106 vs. 0.0129 reflectance units). But for a complex, heterogeneous landscape, the prediction accuracy of ESTARFM is improved even more compared with STARFM (AAD 0.0135 vs. 0.0194). This improved fusion algorithm will support new investigations into how global landscapes are changing across both seasonal and interannual timescales.},
+  keywords = {Data fusion,Landsat,MODIS,Multi-source satellite data,Reflectance,Time-series}
 }
